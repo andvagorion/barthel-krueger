@@ -1,0 +1,2724 @@
+{
+  "orders": [
+    {
+      "german": "Hühnervögel",
+      "latin": "Galliformes",
+      "families": [
+        {
+          "german": "Fasanverwandte",
+          "latin": "Phasianidae",
+          "species": [
+            {
+              "german": "Haselhuhn",
+              "latin": "Tetrastes bonasia"
+            },
+            {
+              "german": "Auerhuhn",
+              "latin": "Tetrao urogallus"
+            },
+            {
+              "german": "Birkhuhn",
+              "latin": "Lyrurus tetrix"
+            },
+            {
+              "german": "Alpenschneehuhn",
+              "latin": "Lagopus muta"
+            },
+            {
+              "german": "Steinhuhn",
+              "latin": "Alectoris graeca"
+            },
+            {
+              "german": "Rebhuhn",
+              "latin": "Perdix perdix"
+            },
+            {
+              "german": "Wachtel",
+              "latin": "Coturnix coturnix"
+            },
+            {
+              "german": "Jagdfasan",
+              "latin": "Phasianus colchicus"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "german": "Entenvögel",
+      "latin": "Anseriformes",
+      "families": [
+        {
+          "german": "Entenverwandte",
+          "latin": "Anatidae",
+          "species": [
+            {
+              "german": "Ringelgans",
+              "latin": "Branta bernicla"
+            },
+            {
+              "german": "Rothalsgans",
+              "latin": "Branta ruficollis"
+            },
+            {
+              "german": "Kanadagans",
+              "latin": "Branta canadensis"
+            },
+            {
+              "german": "Weißwangengans",
+              "latin": "Branta leucopsis"
+            },
+            {
+              "german": "Streifengans",
+              "latin": "Anser indicus"
+            },
+            {
+              "german": "Graugans",
+              "latin": "Anser anser"
+            },
+            {
+              "german": "Waldsaatgans",
+              "latin": "Anser fabalis"
+            },
+            {
+              "german": "Kurzschnabelgans",
+              "latin": "Anser brachyrhynchus"
+            },
+            {
+              "german": "Tundrasaatgans",
+              "latin": "Anser serrirostris"
+            },
+            {
+              "german": "Blässgans",
+              "latin": "Anser albifrons"
+            },
+            {
+              "german": "Zwerggans",
+              "latin": "Anser erythropus"
+            },
+            {
+              "german": "Höckerschwan",
+              "latin": "Cygnus olor"
+            },
+            {
+              "german": "Zwergschwan",
+              "latin": "Cygnus columbianus"
+            },
+            {
+              "german": "Singschwan",
+              "latin": "Cygnus cygnus"
+            },
+            {
+              "german": "Nilgans",
+              "latin": "Alopochen aegyptiaca"
+            },
+            {
+              "german": "Brandgans",
+              "latin": "Tadorna tadorna"
+            },
+            {
+              "german": "Rostgans",
+              "latin": "Tadorna ferruginea"
+            },
+            {
+              "german": "Mandarinente",
+              "latin": "Aix galericulata"
+            },
+            {
+              "german": "Knäkente",
+              "latin": "Spatula querquedula"
+            },
+            {
+              "german": "Blauflügelente",
+              "latin": "Spatula discors"
+            },
+            {
+              "german": "Löffelente",
+              "latin": "Spatula clypeata"
+            },
+            {
+              "german": "Schnatterente",
+              "latin": "Mareca strepera"
+            },
+            {
+              "german": "Pfeifente",
+              "latin": "Mareca penelope"
+            },
+            {
+              "german": "Kanadapfeifente",
+              "latin": "Mareca americana"
+            },
+            {
+              "german": "Stockente",
+              "latin": "Anas platyrhynchos"
+            },
+            {
+              "german": "Spießente",
+              "latin": "Anas acuta"
+            },
+            {
+              "german": "Krickente",
+              "latin": "Anas crecca"
+            },
+            {
+              "german": "Carolinakrickente",
+              "latin": "Anas carolinensis"
+            },
+            {
+              "german": "Marmelente",
+              "latin": "Marmaronetta angustirostris"
+            },
+            {
+              "german": "Kolbenente",
+              "latin": "Netta rufina"
+            },
+            {
+              "german": "Tafelente",
+              "latin": "Aythya ferina"
+            },
+            {
+              "german": "Moorente",
+              "latin": "Aythya nyroca"
+            },
+            {
+              "german": "Ringschnabelente",
+              "latin": "Aythya collaris"
+            },
+            {
+              "german": "Reiherente",
+              "latin": "Aythya fuligula"
+            },
+            {
+              "german": "Bergente",
+              "latin": "Aythya marila"
+            },
+            {
+              "german": "Kanadabergente",
+              "latin": "Aythya affinis"
+            },
+            {
+              "german": "Scheckente",
+              "latin": "Polysticta stelleri"
+            },
+            {
+              "german": "Prachteiderente",
+              "latin": "Somateria spectabilis"
+            },
+            {
+              "german": "Eiderente",
+              "latin": "Somateria mollissima"
+            },
+            {
+              "german": "Kragenente",
+              "latin": "Histrionicus histrionicus"
+            },
+            {
+              "german": "Brillenente",
+              "latin": "Melanitta perspicillata"
+            },
+            {
+              "german": "Samtente",
+              "latin": "Melanitta fusca"
+            },
+            {
+              "german": "Kamtschatkasamtente",
+              "latin": "Melanitta stejnegeri"
+            },
+            {
+              "german": "Trauerente",
+              "latin": "Melanitta nigra"
+            },
+            {
+              "german": "Pazifiktrauerente",
+              "latin": "Melanitta americana"
+            },
+            {
+              "german": "Eisente",
+              "latin": "Clangula hyemalis"
+            },
+            {
+              "german": "Schellente",
+              "latin": "Bucephala clangula"
+            },
+            {
+              "german": "Spatelente",
+              "latin": "Bucephala islandica"
+            },
+            {
+              "german": "Zwergsäger",
+              "latin": "Mergellus albellus"
+            },
+            {
+              "german": "Gänsesäger",
+              "latin": "Mergus merganser"
+            },
+            {
+              "german": "Mittelsäger",
+              "latin": "Mergus serrator"
+            },
+            {
+              "german": "Schwarzkopf-Ruderente",
+              "latin": "Oxyura jamaicensis"
+            },
+            {
+              "german": "Weißkopf-Ruderente",
+              "latin": "Oxyura leucocephala"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "german": "Nachtschwalbenvögel",
+      "latin": "Caprimulgiformes",
+      "families": [
+        {
+          "german": "Nachtschwalben",
+          "latin": "Caprimulgidae",
+          "species": [
+            {
+              "german": "Nachtschwalbe",
+              "latin": "Caprimulgus europaeus"
+            },
+            {
+              "german": "Pharaonennachtschwalbe",
+              "latin": "Caprimulgus aegyptius"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "german": "Seglervögel",
+      "latin": "Apodiformes",
+      "families": [
+        {
+          "german": "Segler",
+          "latin": "Apodidae",
+          "species": [
+            {
+              "german": "Alpensegler",
+              "latin": "Tachymarptis melba"
+            },
+            {
+              "german": "Mauersegler",
+              "latin": "Apus apus"
+            },
+            {
+              "german": "Fahlsegler",
+              "latin": "Apus pallidus"
+            },
+            {
+              "german": "Pazifiksegler",
+              "latin": "Apus pacificus"
+            },
+            {
+              "german": "Haussegler",
+              "latin": "Apus affinis"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "german": "Trappen",
+      "latin": "Otidiformes",
+      "families": [
+        {
+          "german": "Trappen",
+          "latin": "Otididae",
+          "species": [
+            {
+              "german": "Großtrappe",
+              "latin": "Otis tarda"
+            },
+            {
+              "german": "Steppenkragentrappe",
+              "latin": "Chlamydotis macqueenii"
+            },
+            {
+              "german": "Zwergtrappe",
+              "latin": "Tetrax tetrax"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "german": "Kuckucke",
+      "latin": "Cuculiformes",
+      "families": [
+        {
+          "german": "Kuckucke",
+          "latin": "Cuculidae",
+          "species": [
+            {
+              "german": "Häherkuckuck",
+              "latin": "Clamator glandarius"
+            },
+            {
+              "german": "Schwarzschnabelkuckuck",
+              "latin": "Coccyzus erythropthalmus"
+            },
+            {
+              "german": "Kuckuck",
+              "latin": "Cuculus canorus"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "german": "Flughühner",
+      "latin": "Pterocliformes",
+      "families": [
+        {
+          "german": "Flughühner",
+          "latin": "Pteroclidae",
+          "species": [
+            {
+              "german": "Steppenflughuhn",
+              "latin": "Syrrhaptes paradoxus"
+            },
+            {
+              "german": "Sandflughuhn",
+              "latin": "Pterocles orientalis"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "german": "Tauben",
+      "latin": "Columbiformes",
+      "families": [
+        {
+          "german": "Tauben",
+          "latin": "Columbidae",
+          "species": [
+            {
+              "german": "Straßentaube",
+              "latin": "Columba livia f. domestica"
+            },
+            {
+              "german": "Hohltaube",
+              "latin": "Columba oenas"
+            },
+            {
+              "german": "Ringeltaube",
+              "latin": "Columba palumbus"
+            },
+            {
+              "german": "Turteltaube",
+              "latin": "Streptopelia turtur"
+            },
+            {
+              "german": "Orientturteltaube",
+              "latin": "Streptopelia orientalis"
+            },
+            {
+              "german": "Türkentaube",
+              "latin": "Streptopelia decaocto"
+            },
+            {
+              "german": "Carolinataube",
+              "latin": "Zenaida macroura"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "german": "Kranichvögel",
+      "latin": "Gruiformes",
+      "families": [
+        {
+          "german": "Rallen",
+          "latin": "Rallidae",
+          "species": [
+            {
+              "german": "Wasserralle",
+              "latin": "Rallus aquaticus"
+            },
+            {
+              "german": "Wachtelkönig",
+              "latin": "Crex crex"
+            },
+            {
+              "german": "Tüpfelsumpfhuhn",
+              "latin": "Porzana porzana"
+            },
+            {
+              "german": "Kleinsumpfhuhn",
+              "latin": "Zapornia parva"
+            },
+            {
+              "german": "Zwergsumpfhuhn",
+              "latin": "Zapornia pusilla"
+            },
+            {
+              "german": "Purpurhuhn",
+              "latin": "Porphyrio porphyrio"
+            },
+            {
+              "german": "Graukopf-Purpurhuhn",
+              "latin": "Porphyrio poliocephalus"
+            },
+            {
+              "german": "Bronzesultanshuhn",
+              "latin": "Porphyrio alleni"
+            },
+            {
+              "german": "Teichhuhn",
+              "latin": "Gallinula chloropus"
+            },
+            {
+              "german": "Blässhuhn",
+              "latin": "Fulica atra"
+            }
+          ]
+        },
+        {
+          "german": "Kraniche",
+          "latin": "Gruidae",
+          "species": [
+            {
+              "german": "Kanadakranich",
+              "latin": "Antigone canadensis"
+            },
+            {
+              "german": "Jungfernkranich",
+              "latin": "Grus virgo"
+            },
+            {
+              "german": "Kranich",
+              "latin": "Grus grus"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "german": "Lappentaucher",
+      "latin": "Podicipediformes",
+      "families": [
+        {
+          "german": "Lappentaucher",
+          "latin": "Podicipedidae",
+          "species": [
+            {
+              "german": "Zwergtaucher",
+              "latin": "Tachybaptus ruficollis"
+            },
+            {
+              "german": "Bindentaucher",
+              "latin": "Podilymbus podiceps"
+            },
+            {
+              "german": "Rothalstaucher",
+              "latin": "Podiceps grisegena"
+            },
+            {
+              "german": "Haubentaucher",
+              "latin": "Podiceps cristatus"
+            },
+            {
+              "german": "Ohrentaucher",
+              "latin": "Podiceps auritus"
+            },
+            {
+              "german": "Schwarzhalstaucher",
+              "latin": "Podiceps nigricollis"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "german": "Flamingos",
+      "latin": "Phoenicopteriformes",
+      "families": [
+        {
+          "german": "Flamingos",
+          "latin": "Phoenicopteridae",
+          "species": [
+            {
+              "german": "Rosaflamingo",
+              "latin": "Phoenicopterus roseus"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "german": "Regenpfeifervögel",
+      "latin": "Charadriiformes",
+      "families": [
+        {
+          "german": "Triele",
+          "latin": "Burhinidae",
+          "species": [
+            {
+              "german": "Triel",
+              "latin": "Burhinus oedicnemus"
+            }
+          ]
+        },
+        {
+          "german": "Austernfischer",
+          "latin": "Haematopodidae",
+          "species": [
+            {
+              "german": "Austernfischer",
+              "latin": "Haematopus ostralegus"
+            }
+          ]
+        },
+        {
+          "german": "Säbelschnäblerverwandte",
+          "latin": "Recurvirostridae",
+          "species": [
+            {
+              "german": "Stelzenläufer",
+              "latin": "Himantopus himantopus"
+            },
+            {
+              "german": "Säbelschnäbler",
+              "latin": "Recurvirostra avosetta"
+            }
+          ]
+        },
+        {
+          "german": "Regenpfeiferverwandte",
+          "latin": "Charadriidae",
+          "species": [
+            {
+              "german": "Kiebitz",
+              "latin": "Vanellus vanellus"
+            },
+            {
+              "german": "Steppenkiebitz",
+              "latin": "Vanellus gregarius"
+            },
+            {
+              "german": "Weißschwanzkiebitz",
+              "latin": "Vanellus leucurus"
+            },
+            {
+              "german": "Goldregenpfeifer",
+              "latin": "Pluvialis apricaria"
+            },
+            {
+              "german": "Tundra-Goldregenpfeifer",
+              "latin": "Pluvialis fulva"
+            },
+            {
+              "german": "Prärie-Goldregenpfeifer",
+              "latin": "Pluvialis dominica"
+            },
+            {
+              "german": "Kiebitzregenpfeifer",
+              "latin": "Pluvialis squatarola"
+            },
+            {
+              "german": "Sandregenpfeifer",
+              "latin": "Charadrius hiaticula"
+            },
+            {
+              "german": "Flussregenpfeifer",
+              "latin": "Charadrius dubius"
+            },
+            {
+              "german": "Seeregenpfeifer",
+              "latin": "Charadrius alexandrinus"
+            },
+            {
+              "german": "Wüstenregenpfeifer",
+              "latin": "Charadrius leschenaultii"
+            },
+            {
+              "german": "Wermutregenpfeifer",
+              "latin": "Charadrius asiaticus"
+            },
+            {
+              "german": "Mornellregenpfeifer",
+              "latin": "Charadrius morinellus"
+            }
+          ]
+        },
+        {
+          "german": "Schnepfenverwandte",
+          "latin": "Scolopacidae",
+          "species": [
+            {
+              "german": "Prärieläufer",
+              "latin": "Bartramia longicauda"
+            },
+            {
+              "german": "Regenbrachvogel",
+              "latin": "Numenius phaeopus"
+            },
+            {
+              "german": "Dünnschnabel-Brachvogel",
+              "latin": "Numenius tenuirostris"
+            },
+            {
+              "german": "Brachvogel",
+              "latin": "Numenius arquata"
+            },
+            {
+              "german": "Pfuhlschnepfe",
+              "latin": "Limosa lapponica"
+            },
+            {
+              "german": "Uferschnepfe",
+              "latin": "Limosa limosa"
+            },
+            {
+              "german": "Steinwälzer",
+              "latin": "Arenaria interpres"
+            },
+            {
+              "german": "Anadyrknutt",
+              "latin": "Calidris tenuirostris"
+            },
+            {
+              "german": "Knutt",
+              "latin": "Calidris canutus"
+            },
+            {
+              "german": "Kampfläufer",
+              "latin": "Calidris pugnax"
+            },
+            {
+              "german": "Sumpfläufer",
+              "latin": "Calidris falcinellus"
+            },
+            {
+              "german": "Spitzschwanz-Strandläufer",
+              "latin": "Calidris acuminata"
+            },
+            {
+              "german": "Bindenstrandläufer",
+              "latin": "Calidris himantopus"
+            },
+            {
+              "german": "Sichelstrandläufer",
+              "latin": "Calidris ferruginea"
+            },
+            {
+              "german": "Temminckstrandläufer",
+              "latin": "Calidris temminckii"
+            },
+            {
+              "german": "Langzehen-Strandläufer",
+              "latin": "Calidris subminuta"
+            },
+            {
+              "german": "Rotkehl-Strandläufer",
+              "latin": "Calidris ruficollis"
+            },
+            {
+              "german": "Sanderling",
+              "latin": "Calidris alba"
+            },
+            {
+              "german": "Alpenstrandläufer",
+              "latin": "Calidris alpina"
+            },
+            {
+              "german": "Meerstrandläufer",
+              "latin": "Calidris maritima"
+            },
+            {
+              "german": "Bairdstrandläufer",
+              "latin": "Calidris bairdii"
+            },
+            {
+              "german": "Zwergstrandläufer",
+              "latin": "Calidris minuta"
+            },
+            {
+              "german": "Wiesenstrandläufer",
+              "latin": "Calidris minutilla"
+            },
+            {
+              "german": "Weißbürzel-Strandläufer",
+              "latin": "Calidris fuscicollis"
+            },
+            {
+              "german": "Grasläufer",
+              "latin": "Calidris subruficollis"
+            },
+            {
+              "german": "Graubrust-Strandläufer",
+              "latin": "Calidris melanotos"
+            },
+            {
+              "german": "Sandstrandläufer",
+              "latin": "Calidris pusilla"
+            },
+            {
+              "german": "Tundraschlammläufer",
+              "latin": "Limnodromus scolopaceus"
+            },
+            {
+              "german": "Moorschlammläufer",
+              "latin": "Limnodromus griseus"
+            },
+            {
+              "german": "Waldschnepfe",
+              "latin": "Scolopax rusticola"
+            },
+            {
+              "german": "Zwergschnepfe",
+              "latin": "Lymnocryptes minimus"
+            },
+            {
+              "german": "Doppelschnepfe",
+              "latin": "Gallinago media"
+            },
+            {
+              "german": "Bekassine",
+              "latin": "Gallinago gallinago"
+            },
+            {
+              "german": "Terekwasserläufer",
+              "latin": "Xenus cinereus"
+            },
+            {
+              "german": "Wilsonwassertreter",
+              "latin": "Phalaropus tricolor"
+            },
+            {
+              "german": "Odinshühnchen",
+              "latin": "Phalaropus lobatus"
+            },
+            {
+              "german": "Thorshühnchen",
+              "latin": "Phalaropus fulicarius"
+            },
+            {
+              "german": "Flussuferläufer",
+              "latin": "Actitis hypoleucos"
+            },
+            {
+              "german": "Drosseluferläufer",
+              "latin": "Actitis macularius"
+            },
+            {
+              "german": "Waldwasserläufer",
+              "latin": "Tringa ochropus"
+            },
+            {
+              "german": "Gelbschenkel",
+              "latin": "Tringa flavipes"
+            },
+            {
+              "german": "Rotschenkel",
+              "latin": "Tringa totanus"
+            },
+            {
+              "german": "Teichwasserläufer",
+              "latin": "Tringa stagnatilis"
+            },
+            {
+              "german": "Bruchwasserläufer",
+              "latin": "Tringa glareola"
+            },
+            {
+              "german": "Dunkelwasserläufer",
+              "latin": "Tringa erythropus"
+            },
+            {
+              "german": "Grünschenkel",
+              "latin": "Tringa nebularia"
+            }
+          ]
+        },
+        {
+          "german": "Brachschwalbenverwandte",
+          "latin": "Glareolidae",
+          "species": [
+            {
+              "german": "Rennvogel",
+              "latin": "Cursorius cursor"
+            },
+            {
+              "german": "Rotflügel-Brachschwalbe",
+              "latin": "Glareola pratincola"
+            },
+            {
+              "german": "Schwarzflügel-Brachschwalbe",
+              "latin": "Glareola nordmanni"
+            }
+          ]
+        },
+        {
+          "german": "Möwenverwandte",
+          "latin": "Laridae",
+          "species": [
+            {
+              "german": "Noddi",
+              "latin": "Anous stolidus"
+            },
+            {
+              "german": "Dreizehenmöwe",
+              "latin": "Rissa tridactyla"
+            },
+            {
+              "german": "Elfenbeinmöwe",
+              "latin": "Pagophila eburnea"
+            },
+            {
+              "german": "Schwalbenmöwe",
+              "latin": "Xema sabini"
+            },
+            {
+              "german": "Dünnschnabelmöwe",
+              "latin": "Chroicocephalus genei"
+            },
+            {
+              "german": "Bonapartemöwe",
+              "latin": "Chroicocephalus philadelphia"
+            },
+            {
+              "german": "Lachmöwe",
+              "latin": "Chroicocephalus ridibundus"
+            },
+            {
+              "german": "Zwergmöwe",
+              "latin": "Hydrocoloeus minutus"
+            },
+            {
+              "german": "Rosenmöwe",
+              "latin": "Rhodostethia rosea"
+            },
+            {
+              "german": "Aztekenmöwe",
+              "latin": "Leucophaeus atricilla"
+            },
+            {
+              "german": "Präriemöwe",
+              "latin": "Leucophaeus pipixcan"
+            },
+            {
+              "german": "Korallenmöwe",
+              "latin": "Ichthyaetus audouinii"
+            },
+            {
+              "german": "Schwarzkopfmöwe",
+              "latin": "Ichthyaetus melanocephalus"
+            },
+            {
+              "german": "Fischmöwe",
+              "latin": "Ichthyaetus ichthyaetus"
+            },
+            {
+              "german": "Sturmmöwe",
+              "latin": "Larus canus"
+            },
+            {
+              "german": "Ringschnabelmöwe",
+              "latin": "Larus delawarensis"
+            },
+            {
+              "german": "Mantelmöwe",
+              "latin": "Larus marinus"
+            },
+            {
+              "german": "Eismöwe",
+              "latin": "Larus hyperboreus"
+            },
+            {
+              "german": "Polarmöwe",
+              "latin": "Larus glaucoides"
+            },
+            {
+              "german": "Silbermöwe",
+              "latin": "Larus argentatus"
+            },
+            {
+              "german": "Kanadamöwe",
+              "latin": "Larus smithsonianus"
+            },
+            {
+              "german": "Steppenmöwe",
+              "latin": "Larus cachinnans"
+            },
+            {
+              "german": "Mittelmeermöwe",
+              "latin": "Larus michahellis"
+            },
+            {
+              "german": "Heringsmöwe",
+              "latin": "Larus fuscus"
+            },
+            {
+              "german": "Lachseeschwalbe",
+              "latin": "Gelochelidon nilotica"
+            },
+            {
+              "german": "Raubseeschwalbe",
+              "latin": "Hydroprogne caspia"
+            },
+            {
+              "german": "Rüppellseeschwalbe",
+              "latin": "Thalasseus bengalensis"
+            },
+            {
+              "german": "Brandseeschwalbe",
+              "latin": "Thalasseus sandvicensis"
+            },
+            {
+              "german": "Schmuckseeschwalbe",
+              "latin": "Thalasseus elegans"
+            },
+            {
+              "german": "Zwergseeschwalbe",
+              "latin": "Sternula albifrons"
+            },
+            {
+              "german": "Zügelseeschwalbe",
+              "latin": "Onychoprion anaethetus"
+            },
+            {
+              "german": "Rußseeschwalbe",
+              "latin": "Onychoprion fuscatus"
+            },
+            {
+              "german": "Rosenseeschwalbe",
+              "latin": "Sterna dougallii"
+            },
+            {
+              "german": "Flussseeschwalbe",
+              "latin": "Sterna hirundo"
+            },
+            {
+              "german": "Küstenseeschwalbe",
+              "latin": "Sterna paradisaea"
+            },
+            {
+              "german": "Weißbart-Seeschwalbe",
+              "latin": "Chlidonias hybrida"
+            },
+            {
+              "german": "Weißflügel-Seeschwalbe",
+              "latin": "Chlidonias leucopterus"
+            },
+            {
+              "german": "Trauerseeschwalbe",
+              "latin": "Chlidonias niger"
+            }
+          ]
+        },
+        {
+          "german": "Raubmöwen",
+          "latin": "Stercorariidae",
+          "species": [
+            {
+              "german": "Skua",
+              "latin": "Stercorarius skua"
+            },
+            {
+              "german": "Spatelraubmöwe",
+              "latin": "Stercorarius pomarinus"
+            },
+            {
+              "german": "Schmarotzerraubmöwe",
+              "latin": "Stercorarius parasiticus"
+            },
+            {
+              "german": "Falkenraubmöwe",
+              "latin": "Stercorarius longicaudus"
+            }
+          ]
+        },
+        {
+          "german": "Alke",
+          "latin": "Alcidae",
+          "species": [
+            {
+              "german": "Krabbentaucher",
+              "latin": "Alle alle"
+            },
+            {
+              "german": "Dickschnabellumme",
+              "latin": "Uria lomvia"
+            },
+            {
+              "german": "Trottellumme",
+              "latin": "Uria aalge"
+            },
+            {
+              "german": "Tordalk",
+              "latin": "Alca torda"
+            },
+            {
+              "german": "Gryllteiste",
+              "latin": "Cepphus grylle"
+            },
+            {
+              "german": "Papageitaucher",
+              "latin": "Fratercula arctica"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "german": "Seetaucher",
+      "latin": "Gaviiformes",
+      "families": [
+        {
+          "german": "Seetaucher",
+          "latin": "Gaviidae",
+          "species": [
+            {
+              "german": "Sterntaucher",
+              "latin": "Gavia stellata"
+            },
+            {
+              "german": "Prachttaucher",
+              "latin": "Gavia arctica"
+            },
+            {
+              "german": "Eistaucher",
+              "latin": "Gavia immer"
+            },
+            {
+              "german": "Gelbschnabeltaucher",
+              "latin": "Gavia adamsii"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "german": "Röhrennasen",
+      "latin": "Procellariiformes",
+      "families": [
+        {
+          "german": "Sturmschwalben",
+          "latin": "Oceanitidae",
+          "species": [
+            {
+              "german": "Buntfuß-Sturmschwalbe",
+              "latin": "Oceanites oceanicus"
+            }
+          ]
+        },
+        {
+          "german": "Albatrosse",
+          "latin": "Diomedeidae",
+          "species": [
+            {
+              "german": "Schwarzbrauenalbatros",
+              "latin": "Thalassarche melanophris"
+            }
+          ]
+        },
+        {
+          "german": "Wellenläufer",
+          "latin": "Hydrobatidae",
+          "species": [
+            {
+              "german": "Sturmwellenläufer",
+              "latin": "Hydrobates pelagicus"
+            },
+            {
+              "german": "Wellenläufer",
+              "latin": "Oceanodroma leucorhoa"
+            }
+          ]
+        },
+        {
+          "german": "Sturmvögel",
+          "latin": "Procellariidae",
+          "species": [
+            {
+              "german": "Eissturmvogel",
+              "latin": "Fulmarus glacialis"
+            },
+            {
+              "german": "Sepiasturmtaucher",
+              "latin": "Calonectris diomedea"
+            },
+            {
+              "german": "Corysturmtaucher",
+              "latin": "Calonectris borealis"
+            },
+            {
+              "german": "Dunkelsturmtaucher",
+              "latin": "Ardenna grisea"
+            },
+            {
+              "german": "Kappensturmtaucher",
+              "latin": "Ardenna gravis"
+            },
+            {
+              "german": "Atlantiksturmtaucher",
+              "latin": "Puffinus puffinus"
+            },
+            {
+              "german": "Balearensturmtaucher",
+              "latin": "Puffinus mauretanicus"
+            },
+            {
+              "german": "Barolosturmtaucher",
+              "latin": "Puffinus baroli"
+            },
+            {
+              "german": "Bulwersturmvogel",
+              "latin": "Bulweria bulwerii"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "german": "Störche",
+      "latin": "Ciconiiformes",
+      "families": [
+        {
+          "german": "Störche",
+          "latin": "Ciconiidae",
+          "species": [
+            {
+              "german": "Schwarzstorch",
+              "latin": "Ciconia nigra"
+            },
+            {
+              "german": "Weißstorch",
+              "latin": "Ciconia ciconia"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "german": "Ruderfüsser",
+      "latin": "Suliformes",
+      "families": [
+        {
+          "german": "Tölpel",
+          "latin": "Sulidae",
+          "species": [
+            {
+              "german": "Basstölpel",
+              "latin": "Morus bassanus"
+            },
+            {
+              "german": "Weißbauchtölpel",
+              "latin": "Sula leucogaster"
+            }
+          ]
+        },
+        {
+          "german": "Scharben",
+          "latin": "Phalacrocoracidae",
+          "species": [
+            {
+              "german": "Zwergscharbe",
+              "latin": "Microcarbo pygmaeus"
+            },
+            {
+              "german": "Krähenscharbe",
+              "latin": "Phalacrocorax aristotelis"
+            },
+            {
+              "german": "Kormoran",
+              "latin": "Phalacrocorax carbo"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "german": "Pelikanvögel",
+      "latin": "Pelecaniformes",
+      "families": [
+        {
+          "german": "Ibisse",
+          "latin": "Threskiornithidae",
+          "species": [
+            {
+              "german": "Sichler",
+              "latin": "Plegadis falcinellus"
+            },
+            {
+              "german": "Löffler",
+              "latin": "Platalea leucorodia"
+            }
+          ]
+        },
+        {
+          "german": "Reiher",
+          "latin": "Ardeidae",
+          "species": [
+            {
+              "german": "Rohrdommel",
+              "latin": "Botaurus stellaris"
+            },
+            {
+              "german": "Zwergdommel",
+              "latin": "Ixobrychus minutus"
+            },
+            {
+              "german": "Nachtreiher",
+              "latin": "Nycticorax nycticorax"
+            },
+            {
+              "german": "Rallenreiher",
+              "latin": "Ardeola ralloides"
+            },
+            {
+              "german": "Kuhreiher",
+              "latin": "Bubulcus ibis"
+            },
+            {
+              "german": "Graureiher",
+              "latin": "Ardea cinerea"
+            },
+            {
+              "german": "Purpurreiher",
+              "latin": "Ardea purpurea"
+            },
+            {
+              "german": "Silberreiher",
+              "latin": "Ardea alba"
+            },
+            {
+              "german": "Seidenreiher",
+              "latin": "Egretta garzetta"
+            }
+          ]
+        },
+        {
+          "german": "Pelikane",
+          "latin": "Pelecanidae",
+          "species": [
+            {
+              "german": "Rosapelikan",
+              "latin": "Pelecanus onocrotalus"
+            },
+            {
+              "german": "Krauskopfpelikan",
+              "latin": "Pelecanus crispus"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "german": "Greifvögel",
+      "latin": "Accipitriformes",
+      "families": [
+        {
+          "german": "Fischadler",
+          "latin": "Pandionidae",
+          "species": [
+            {
+              "german": "Fischadler",
+              "latin": "Pandion haliaetus"
+            }
+          ]
+        },
+        {
+          "german": "Habichtverwandte",
+          "latin": "Accipitridae",
+          "species": [
+            {
+              "german": "Gleitaar",
+              "latin": "Elanus caeruleus"
+            },
+            {
+              "german": "Bartgeier",
+              "latin": "Gypaetus barbatus"
+            },
+            {
+              "german": "Schmutzgeier",
+              "latin": "Neophron percnopterus"
+            },
+            {
+              "german": "Wespenbussard",
+              "latin": "Pernis apivorus"
+            },
+            {
+              "german": "Gänsegeier",
+              "latin": "Gyps fulvus"
+            },
+            {
+              "german": "Mönchsgeier",
+              "latin": "Aegypius monachus"
+            },
+            {
+              "german": "Schlangenadler",
+              "latin": "Circaetus gallicus"
+            },
+            {
+              "german": "Schreiadler",
+              "latin": "Clanga pomarina"
+            },
+            {
+              "german": "Schelladler",
+              "latin": "Clanga clanga"
+            },
+            {
+              "german": "Zwergadler",
+              "latin": "Hieraaetus pennatus"
+            },
+            {
+              "german": "Steppenadler",
+              "latin": "Aquila nipalensis"
+            },
+            {
+              "german": "Kaiseradler",
+              "latin": "Aquila heliaca"
+            },
+            {
+              "german": "Steinadler",
+              "latin": "Aquila chrysaetos"
+            },
+            {
+              "german": "Habichtsadler",
+              "latin": "Aquila fasciata"
+            },
+            {
+              "german": "Sperber",
+              "latin": "Accipiter nisus"
+            },
+            {
+              "german": "Habicht",
+              "latin": "Accipiter gentilis"
+            },
+            {
+              "german": "Rohrweihe",
+              "latin": "Circus aeruginosus"
+            },
+            {
+              "german": "Kornweihe",
+              "latin": "Circus cyaneus"
+            },
+            {
+              "german": "Steppenweihe",
+              "latin": "Circus macrourus"
+            },
+            {
+              "german": "Wiesenweihe",
+              "latin": "Circus pygargus"
+            },
+            {
+              "german": "Rotmilan",
+              "latin": "Milvus milvus"
+            },
+            {
+              "german": "Schwarzmilan",
+              "latin": "Milvus migrans"
+            },
+            {
+              "german": "Seeadler",
+              "latin": "Haliaeetus albicilla"
+            },
+            {
+              "german": "Raufußbussard",
+              "latin": "Buteo lagopus"
+            },
+            {
+              "german": "Adlerbussard",
+              "latin": "Buteo rufinus"
+            },
+            {
+              "german": "Mäusebussard",
+              "latin": "Buteo buteo"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "german": "Eulen",
+      "latin": "Strigiformes",
+      "families": [
+        {
+          "german": "Schleiereulen",
+          "latin": "Tytonidae",
+          "species": [
+            {
+              "german": "Schleiereule",
+              "latin": "Tyto alba"
+            }
+          ]
+        },
+        {
+          "german": "Eulen",
+          "latin": "Strigidae",
+          "species": [
+            {
+              "german": "Zwergohreule",
+              "latin": "Otus scops"
+            },
+            {
+              "german": "Schneeeule",
+              "latin": "Bubo scandiacus"
+            },
+            {
+              "german": "Uhu",
+              "latin": "Bubo bubo"
+            },
+            {
+              "german": "Waldkauz",
+              "latin": "Strix aluco"
+            },
+            {
+              "german": "Habichtskauz",
+              "latin": "Strix uralensis"
+            },
+            {
+              "german": "Sperbereule",
+              "latin": "Surnia ulula"
+            },
+            {
+              "german": "Sperlingskauz",
+              "latin": "Glaucidium passerinum"
+            },
+            {
+              "german": "Steinkauz",
+              "latin": "Athene noctua"
+            },
+            {
+              "german": "Raufußkauz",
+              "latin": "Aegolius funereus"
+            },
+            {
+              "german": "Waldohreule",
+              "latin": "Asio otus"
+            },
+            {
+              "german": "Sumpfohreule",
+              "latin": "Asio flammeus"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "german": "Hornvögel",
+      "latin": "Bucerotiformes",
+      "families": [
+        {
+          "german": "Wiedehopfe",
+          "latin": "Upupidae",
+          "species": [
+            {
+              "german": "Wiedehopf",
+              "latin": "Upupa epops"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "german": "Rackenvögel",
+      "latin": "Coraciiformes",
+      "families": [
+        {
+          "german": "Racken",
+          "latin": "Coraciidae",
+          "species": [
+            {
+              "german": "Blauracke",
+              "latin": "Coracias garrulus"
+            }
+          ]
+        },
+        {
+          "german": "Eisvögel",
+          "latin": "Alcedinidae",
+          "species": [
+            {
+              "german": "Eisvogel",
+              "latin": "Alcedo atthis"
+            }
+          ]
+        },
+        {
+          "german": "Spinte",
+          "latin": "Meropidae",
+          "species": [
+            {
+              "german": "Blauwangenspint",
+              "latin": "Merops persicus"
+            },
+            {
+              "german": "Bienenfresser",
+              "latin": "Merops apiaster"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "german": "Spechtvögel",
+      "latin": "Piciformes",
+      "families": [
+        {
+          "german": "Spechte",
+          "latin": "Picidae",
+          "species": [
+            {
+              "german": "Wendehals",
+              "latin": "Jynx torquilla"
+            },
+            {
+              "german": "Dreizehenspecht",
+              "latin": "Picoides tridactylus"
+            },
+            {
+              "german": "Mittelspecht",
+              "latin": "Dendrocoptes medius"
+            },
+            {
+              "german": "Kleinspecht",
+              "latin": "Dryobates minor"
+            },
+            {
+              "german": "Blutspecht",
+              "latin": "Dendrocopos syriacus"
+            },
+            {
+              "german": "Buntspecht",
+              "latin": "Dendrocopos major"
+            },
+            {
+              "german": "Weißrückenspecht",
+              "latin": "Dendrocopos leucotos"
+            },
+            {
+              "german": "Schwarzspecht",
+              "latin": "Dryocopus martius"
+            },
+            {
+              "german": "Grünspecht",
+              "latin": "Picus viridis"
+            },
+            {
+              "german": "Grauspecht",
+              "latin": "Picus canus"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "german": "Falken",
+      "latin": "Falconiformes",
+      "families": [
+        {
+          "german": "Falken",
+          "latin": "Falconidae",
+          "species": [
+            {
+              "german": "Rötelfalke",
+              "latin": "Falco naumanni"
+            },
+            {
+              "german": "Turmfalke",
+              "latin": "Falco tinnunculus"
+            },
+            {
+              "german": "Rotfußfalke",
+              "latin": "Falco vespertinus"
+            },
+            {
+              "german": "Eleonorenfalke",
+              "latin": "Falco eleonorae"
+            },
+            {
+              "german": "Merlin",
+              "latin": "Falco columbarius"
+            },
+            {
+              "german": "Baumfalke",
+              "latin": "Falco subbuteo"
+            },
+            {
+              "german": "Würgfalke",
+              "latin": "Falco cherrug"
+            },
+            {
+              "german": "Gerfalke",
+              "latin": "Falco rusticolus"
+            },
+            {
+              "german": "Wanderfalke",
+              "latin": "Falco peregrinus"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "german": "Papageien",
+      "latin": "Psittaciformes",
+      "families": [
+        {
+          "german": "Altweltpapageien",
+          "latin": "Psittaculidae",
+          "species": [
+            {
+              "german": "Halsbandsittich",
+              "latin": "Psittacula krameri"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "german": "Sperlingsvögel",
+      "latin": "Passeriformes",
+      "families": [
+        {
+          "german": "Würger",
+          "latin": "Laniidae",
+          "species": [
+            {
+              "german": "Braunwürger",
+              "latin": "Lanius cristatus"
+            },
+            {
+              "german": "Neuntöter",
+              "latin": "Lanius collurio"
+            },
+            {
+              "german": "Isabellwürger",
+              "latin": "Lanius isabellinus"
+            },
+            {
+              "german": "Rotschwanzwürger",
+              "latin": "Lanius phoenicuroides"
+            },
+            {
+              "german": "Schwarzstirnwürger",
+              "latin": "Lanius minor"
+            },
+            {
+              "german": "Raubwürger",
+              "latin": "Lanius excubitor"
+            },
+            {
+              "german": "Rotkopfwürger",
+              "latin": "Lanius senator"
+            },
+            {
+              "german": "Maskenwürger",
+              "latin": "Lanius nubicus"
+            }
+          ]
+        },
+        {
+          "german": "Vireos",
+          "latin": "Vireonidae",
+          "species": [
+            {
+              "german": "Gelbkehlvireo",
+              "latin": "Vireo flavifrons"
+            },
+            {
+              "german": "Rotaugenvireo",
+              "latin": "Vireo olivaceus"
+            }
+          ]
+        },
+        {
+          "german": "Pirole",
+          "latin": "Oriolidae",
+          "species": [
+            {
+              "german": "Pirol",
+              "latin": "Oriolus oriolus"
+            }
+          ]
+        },
+        {
+          "german": "Krähenverwandte",
+          "latin": "Corvidae",
+          "species": [
+            {
+              "german": "Eichelhäher",
+              "latin": "Garrulus glandarius"
+            },
+            {
+              "german": "Elster",
+              "latin": "Pica pica"
+            },
+            {
+              "german": "Tannenhäher",
+              "latin": "Nucifraga caryocatactes"
+            },
+            {
+              "german": "Alpenkrähe",
+              "latin": "Pyrrhocorax pyrrhocorax"
+            },
+            {
+              "german": "Alpendohle",
+              "latin": "Pyrrhocorax graculus"
+            },
+            {
+              "german": "Dohle",
+              "latin": "Coloeus monedula"
+            },
+            {
+              "german": "Saatkrähe",
+              "latin": "Corvus frugilegus"
+            },
+            {
+              "german": "Rabenkrähe",
+              "latin": "Corvus corone"
+            },
+            {
+              "german": "Nebelkrähe",
+              "latin": "Corvus cornix"
+            },
+            {
+              "german": "Kolkrabe",
+              "latin": "Corvus corax"
+            }
+          ]
+        },
+        {
+          "german": "Seidenschwänze",
+          "latin": "Bombycillidae",
+          "species": [
+            {
+              "german": "Seidenschwanz",
+              "latin": "Bombycilla garrulus"
+            }
+          ]
+        },
+        {
+          "german": "Meisen",
+          "latin": "Paridae",
+          "species": [
+            {
+              "german": "Tannenmeise",
+              "latin": "Periparus ater"
+            },
+            {
+              "german": "Haubenmeise",
+              "latin": "Lophophanes cristatus"
+            },
+            {
+              "german": "Sumpfmeise",
+              "latin": "Poecile palustris"
+            },
+            {
+              "german": "Weidenmeise",
+              "latin": "Poecile montanus"
+            },
+            {
+              "german": "Blaumeise",
+              "latin": "Cyanistes caeruleus"
+            },
+            {
+              "german": "Lasurmeise",
+              "latin": "Cyanistes cyanus"
+            },
+            {
+              "german": "Kohlmeise",
+              "latin": "Parus major"
+            }
+          ]
+        },
+        {
+          "german": "Beutelmeisen",
+          "latin": "Remizidae",
+          "species": [
+            {
+              "german": "Beutelmeise",
+              "latin": "Remiz pendulinus"
+            }
+          ]
+        },
+        {
+          "german": "Bartmeisen",
+          "latin": "Panuridae",
+          "species": [
+            {
+              "german": "Bartmeise",
+              "latin": "Panurus biarmicus"
+            }
+          ]
+        },
+        {
+          "german": "Lerchen",
+          "latin": "Alaudidae",
+          "species": [
+            {
+              "german": "Heidelerche",
+              "latin": "Lullula arborea"
+            },
+            {
+              "german": "Weißflügellerche",
+              "latin": "Alauda leucoptera"
+            },
+            {
+              "german": "Feldlerche",
+              "latin": "Alauda arvensis"
+            },
+            {
+              "german": "Haubenlerche",
+              "latin": "Galerida cristata"
+            },
+            {
+              "german": "Ohrenlerche",
+              "latin": "Eremophila alpestris"
+            },
+            {
+              "german": "Kurzzehenlerche",
+              "latin": "Calandrella brachydactyla"
+            },
+            {
+              "german": "Kalanderlerche",
+              "latin": "Melanocorypha calandra"
+            },
+            {
+              "german": "Schwarzsteppenlerche",
+              "latin": "Melanocorypha yeltoniensis"
+            },
+            {
+              "german": "Stummellerche",
+              "latin": "Alaudala rufescens"
+            }
+          ]
+        },
+        {
+          "german": "Schwalben",
+          "latin": "Hirundinidae",
+          "species": [
+            {
+              "german": "Uferschwalbe",
+              "latin": "Riparia riparia"
+            },
+            {
+              "german": "Rauchschwalbe",
+              "latin": "Hirundo rustica"
+            },
+            {
+              "german": "Felsenschwalbe",
+              "latin": "Ptyonoprogne rupestris"
+            },
+            {
+              "german": "Mehlschwalbe",
+              "latin": "Delichon urbicum"
+            },
+            {
+              "german": "Rötelschwalbe",
+              "latin": "Cecropis daurica"
+            }
+          ]
+        },
+        {
+          "german": "Seidensängerverwandte",
+          "latin": "Cettiidae",
+          "species": [
+            {
+              "german": "Seidensänger",
+              "latin": "Cettia cetti"
+            }
+          ]
+        },
+        {
+          "german": "Schwanzmeisen",
+          "latin": "Aegithalidae",
+          "species": [
+            {
+              "german": "Schwanzmeise",
+              "latin": "Aegithalos caudatus"
+            }
+          ]
+        },
+        {
+          "german": "Laubsänger",
+          "latin": "Phylloscopidae",
+          "species": [
+            {
+              "german": "Waldlaubsänger",
+              "latin": "Phylloscopus sibilatrix"
+            },
+            {
+              "german": "Berglaubsänger",
+              "latin": "Phylloscopus bonelli"
+            },
+            {
+              "german": "Tienschan-Laubsänger",
+              "latin": "Phylloscopus humei"
+            },
+            {
+              "german": "Gelbbrauen-Laubsänger",
+              "latin": "Phylloscopus inornatus"
+            },
+            {
+              "german": "Goldhähnchen-Laubsänger",
+              "latin": "Phylloscopus proregulus"
+            },
+            {
+              "german": "Bartlaubsänger",
+              "latin": "Phylloscopus schwarzi"
+            },
+            {
+              "german": "Dunkellaubsänger",
+              "latin": "Phylloscopus fuscatus"
+            },
+            {
+              "german": "Fitis",
+              "latin": "Phylloscopus trochilus"
+            },
+            {
+              "german": "Zilpzalp",
+              "latin": "Phylloscopus collybita"
+            },
+            {
+              "german": "Iberienzilpzalp",
+              "latin": "Phylloscopus ibericus"
+            },
+            {
+              "german": "Kronenlaubsänger",
+              "latin": "Phylloscopus coronatus"
+            },
+            {
+              "german": "Wacholderlaubsänger",
+              "latin": "Phylloscopus nitidus"
+            },
+            {
+              "german": "Middendorff-Laubsänger",
+              "latin": "Phylloscopus plumbeitarsus"
+            },
+            {
+              "german": "Grünlaubsänger",
+              "latin": "Phylloscopus trochiloides"
+            },
+            {
+              "german": "Wanderlaubsänger",
+              "latin": "Phylloscopus borealis"
+            }
+          ]
+        },
+        {
+          "german": "Rohrsängerverwandte",
+          "latin": "Acrocephalidae",
+          "species": [
+            {
+              "german": "Drosselrohrsänger",
+              "latin": "Acrocephalus arundinaceus"
+            },
+            {
+              "german": "Mariskenrohrsänger",
+              "latin": "Acrocephalus melanopogon"
+            },
+            {
+              "german": "Seggenrohrsänger",
+              "latin": "Acrocephalus paludicola"
+            },
+            {
+              "german": "Schilfrohrsänger",
+              "latin": "Acrocephalus schoenobaenus"
+            },
+            {
+              "german": "Feldrohrsänger",
+              "latin": "Acrocephalus agricola"
+            },
+            {
+              "german": "Buschrohrsänger",
+              "latin": "Acrocephalus dumetorum"
+            },
+            {
+              "german": "Teichrohrsänger",
+              "latin": "Acrocephalus scirpaceus"
+            },
+            {
+              "german": "Sumpfrohrsänger",
+              "latin": "Acrocephalus palustris"
+            },
+            {
+              "german": "Buschspötter",
+              "latin": "Iduna caligata"
+            },
+            {
+              "german": "Steppenspötter",
+              "latin": "Iduna rama"
+            },
+            {
+              "german": "Blassspötter",
+              "latin": "Iduna pallida"
+            },
+            {
+              "german": "Orpheusspötter",
+              "latin": "Hippolais polyglotta"
+            },
+            {
+              "german": "Gelbspötter",
+              "latin": "Hippolais icterina"
+            }
+          ]
+        },
+        {
+          "german": "Schwirlverwandte",
+          "latin": "Locustellidae",
+          "species": [
+            {
+              "german": "Streifenschwirl",
+              "latin": "Helopsaltes certhiola"
+            },
+            {
+              "german": "Strichelschwirl",
+              "latin": "Locustella lanceolata"
+            },
+            {
+              "german": "Feldschwirl",
+              "latin": "Locustella naevia"
+            },
+            {
+              "german": "Schlagschwirl",
+              "latin": "Locustella fluviatilis"
+            },
+            {
+              "german": "Rohrschwirl",
+              "latin": "Locustella luscinioides"
+            }
+          ]
+        },
+        {
+          "german": "Halmsänger",
+          "latin": "Cisticolidae",
+          "species": [
+            {
+              "german": "Zistensänger",
+              "latin": "Cisticola juncidis"
+            }
+          ]
+        },
+        {
+          "german": "Grasmückenverwandte",
+          "latin": "Sylviidae",
+          "species": [
+            {
+              "german": "Mönchsgrasmücke",
+              "latin": "Sylvia atricapilla"
+            },
+            {
+              "german": "Gartengrasmücke",
+              "latin": "Sylvia borin"
+            },
+            {
+              "german": "Sperbergrasmücke",
+              "latin": "Sylvia nisoria"
+            },
+            {
+              "german": "Klappergrasmücke",
+              "latin": "Sylvia curruca"
+            },
+            {
+              "german": "Orpheusgrasmücke",
+              "latin": "Sylvia hortensis"
+            },
+            {
+              "german": "Wüstengrasmücke",
+              "latin": "Sylvia nana"
+            },
+            {
+              "german": "Dorngrasmücke",
+              "latin": "Sylvia communis"
+            },
+            {
+              "german": "Provencegrasmücke",
+              "latin": "Sylvia undata"
+            },
+            {
+              "german": "Brillengrasmücke",
+              "latin": "Sylvia conspicillata"
+            },
+            {
+              "german": "Weißbart-Grasmücke",
+              "latin": "Sylvia cantillans"
+            },
+            {
+              "german": "Ligurien-Bartgrasmücke",
+              "latin": "Sylvia subalpina"
+            },
+            {
+              "german": "Samtkopf-Grasmücke",
+              "latin": "Sylvia melanocephala"
+            }
+          ]
+        },
+        {
+          "german": "Goldhähnchen",
+          "latin": "Regulidae",
+          "species": [
+            {
+              "german": "Sommergoldhähnchen",
+              "latin": "Regulus ignicapilla"
+            },
+            {
+              "german": "Wintergoldhähnchen",
+              "latin": "Regulus regulus"
+            }
+          ]
+        },
+        {
+          "german": "Zaunkönige",
+          "latin": "Troglodytidae",
+          "species": [
+            {
+              "german": "Zaunkönig",
+              "latin": "Troglodytes troglodytes"
+            }
+          ]
+        },
+        {
+          "german": "Kleiber",
+          "latin": "Sittidae",
+          "species": [
+            {
+              "german": "Kleiber",
+              "latin": "Sitta europaea"
+            }
+          ]
+        },
+        {
+          "german": "Mauerläufer",
+          "latin": "Tichodromidae",
+          "species": [
+            {
+              "german": "Mauerläufer",
+              "latin": "Tichodroma muraria"
+            }
+          ]
+        },
+        {
+          "german": "Baumläufer",
+          "latin": "Certhiidae",
+          "species": [
+            {
+              "german": "Waldbaumläufer",
+              "latin": "Certhia familiaris"
+            },
+            {
+              "german": "Gartenbaumläufer",
+              "latin": "Certhia brachydactyla"
+            }
+          ]
+        },
+        {
+          "german": "Spottdrosseln",
+          "latin": "Mimidae",
+          "species": [
+            {
+              "german": "Katzenspottdrossel",
+              "latin": "Dumetella carolinensis"
+            }
+          ]
+        },
+        {
+          "german": "Starenverwandte",
+          "latin": "Sturnidae",
+          "species": [
+            {
+              "german": "Rosenstar",
+              "latin": "Pastor roseus"
+            },
+            {
+              "german": "Star",
+              "latin": "Sturnus vulgaris"
+            }
+          ]
+        },
+        {
+          "german": "Drosseln",
+          "latin": "Turdidae",
+          "species": [
+            {
+              "german": "Schieferdrossel",
+              "latin": "Geokichla sibirica"
+            },
+            {
+              "german": "Erddrossel",
+              "latin": "Zoothera aurea"
+            },
+            {
+              "german": "Grauwangen-Musendrossel",
+              "latin": "Catharus minimus"
+            },
+            {
+              "german": "Zwergmusendrossel",
+              "latin": "Catharus ustulatus"
+            },
+            {
+              "german": "Einsiedler-Musendrossel",
+              "latin": "Catharus guttatus"
+            },
+            {
+              "german": "Einfarbdrossel",
+              "latin": "Turdus unicolor"
+            },
+            {
+              "german": "Ringdrossel",
+              "latin": "Turdus torquatus"
+            },
+            {
+              "german": "Amsel",
+              "latin": "Turdus merula"
+            },
+            {
+              "german": "Weißbrauendrossel",
+              "latin": "Turdus obscurus"
+            },
+            {
+              "german": "Schwarzkehldrossel",
+              "latin": "Turdus atrogularis"
+            },
+            {
+              "german": "Rotkehldrossel",
+              "latin": "Turdus ruficollis"
+            },
+            {
+              "german": "Rostschwanzdrossel",
+              "latin": "Turdus naumanni"
+            },
+            {
+              "german": "Rostflügeldrossel",
+              "latin": "Turdus eunomus"
+            },
+            {
+              "german": "Wacholderdrossel",
+              "latin": "Turdus pilaris"
+            },
+            {
+              "german": "Rotdrossel",
+              "latin": "Turdus iliacus"
+            },
+            {
+              "german": "Singdrossel",
+              "latin": "Turdus philomelos"
+            },
+            {
+              "german": "Misteldrossel",
+              "latin": "Turdus viscivorus"
+            },
+            {
+              "german": "Wanderdrossel",
+              "latin": "Turdus migratorius"
+            }
+          ]
+        },
+        {
+          "german": "Schnäpperverwandte",
+          "latin": "Muscicapidae",
+          "species": [
+            {
+              "german": "Heckensänger",
+              "latin": "Cercotrichas galactotes"
+            },
+            {
+              "german": "Grauschnäpper",
+              "latin": "Muscicapa striata"
+            },
+            {
+              "german": "Rotkehlchen",
+              "latin": "Erithacus rubecula"
+            },
+            {
+              "german": "Blaukehlchen",
+              "latin": "Luscinia svecica"
+            },
+            {
+              "german": "Sprosser",
+              "latin": "Luscinia luscinia"
+            },
+            {
+              "german": "Nachtigall",
+              "latin": "Luscinia megarhynchos"
+            },
+            {
+              "german": "Rubinkehlchen",
+              "latin": "Calliope calliope"
+            },
+            {
+              "german": "Blauschwanz",
+              "latin": "Tarsiger cyanurus"
+            },
+            {
+              "german": "Trauerschnäpper",
+              "latin": "Ficedula hypoleuca"
+            },
+            {
+              "german": "Halsbandschnäpper",
+              "latin": "Ficedula albicollis"
+            },
+            {
+              "german": "Zwergschnäpper",
+              "latin": "Ficedula parva"
+            },
+            {
+              "german": "Hausrotschwanz",
+              "latin": "Phoenicurus ochruros"
+            },
+            {
+              "german": "Gartenrotschwanz",
+              "latin": "Phoenicurus phoenicurus"
+            },
+            {
+              "german": "Steinrötel",
+              "latin": "Monticola saxatilis"
+            },
+            {
+              "german": "Blaumerle",
+              "latin": "Monticola solitarius"
+            },
+            {
+              "german": "Braunkehlchen",
+              "latin": "Saxicola rubetra"
+            },
+            {
+              "german": "Schwarzkehlchen",
+              "latin": "Saxicola rubicola"
+            },
+            {
+              "german": "Pallasschwarzkehlchen",
+              "latin": "Saxicola maurus"
+            },
+            {
+              "german": "Steinschmätzer",
+              "latin": "Oenanthe oenanthe"
+            },
+            {
+              "german": "Isabellsteinschmätzer",
+              "latin": "Oenanthe isabellina"
+            },
+            {
+              "german": "Wüstensteinschmätzer",
+              "latin": "Oenanthe deserti"
+            },
+            {
+              "german": "Mittelmeer-Steinschmätzer",
+              "latin": "Oenanthe hispanica"
+            },
+            {
+              "german": "Zypernsteinschmätzer",
+              "latin": "Oenanthe cypriaca"
+            },
+            {
+              "german": "Nonnensteinschmätzer",
+              "latin": "Oenanthe pleschanka"
+            }
+          ]
+        },
+        {
+          "german": "Wasseramseln",
+          "latin": "Cinclidae",
+          "species": [
+            {
+              "german": "Wasseramsel",
+              "latin": "Cinclus cinclus"
+            }
+          ]
+        },
+        {
+          "german": "Sperlinge",
+          "latin": "Passeridae",
+          "species": [
+            {
+              "german": "Haussperling",
+              "latin": "Passer domesticus"
+            },
+            {
+              "german": "Feldsperling",
+              "latin": "Passer montanus"
+            },
+            {
+              "german": "Steinsperling",
+              "latin": "Petronia petronia"
+            },
+            {
+              "german": "Schneesperling",
+              "latin": "Montifringilla nivalis"
+            }
+          ]
+        },
+        {
+          "german": "Braunellen",
+          "latin": "Prunellidae",
+          "species": [
+            {
+              "german": "Alpenbraunelle",
+              "latin": "Prunella collaris"
+            },
+            {
+              "german": "Bergbraunelle",
+              "latin": "Prunella montanella"
+            },
+            {
+              "german": "Schwarzkehlbraunelle",
+              "latin": "Prunella atrogularis"
+            },
+            {
+              "german": "Heckenbraunelle",
+              "latin": "Prunella modularis"
+            }
+          ]
+        },
+        {
+          "german": "Stelzenverwandte",
+          "latin": "Motacillidae",
+          "species": [
+            {
+              "german": "Schafstelze",
+              "latin": "Motacilla flava"
+            },
+            {
+              "german": "Zitronenstelze",
+              "latin": "Motacilla citreola"
+            },
+            {
+              "german": "Gebirgsstelze",
+              "latin": "Motacilla cinerea"
+            },
+            {
+              "german": "Bachstelze",
+              "latin": "Motacilla alba"
+            },
+            {
+              "german": "Spornpieper",
+              "latin": "Anthus richardi"
+            },
+            {
+              "german": "Steppenpieper",
+              "latin": "Anthus godlewskii"
+            },
+            {
+              "german": "Brachpieper",
+              "latin": "Anthus campestris"
+            },
+            {
+              "german": "Wiesenpieper",
+              "latin": "Anthus pratensis"
+            },
+            {
+              "german": "Baumpieper",
+              "latin": "Anthus trivialis"
+            },
+            {
+              "german": "Waldpieper",
+              "latin": "Anthus hodgsoni"
+            },
+            {
+              "german": "Petschorapieper",
+              "latin": "Anthus gustavi"
+            },
+            {
+              "german": "Rotkehlpieper",
+              "latin": "Anthus cervinus"
+            },
+            {
+              "german": "Pazifikpieper",
+              "latin": "Anthus rubescens"
+            },
+            {
+              "german": "Bergpieper",
+              "latin": "Anthus spinoletta"
+            },
+            {
+              "german": "Strandpieper",
+              "latin": "Anthus petrosus"
+            }
+          ]
+        },
+        {
+          "german": "Finkenverwandte",
+          "latin": "Fringillidae",
+          "species": [
+            {
+              "german": "Buchfink",
+              "latin": "Fringilla coelebs"
+            },
+            {
+              "german": "Bergfink",
+              "latin": "Fringilla montifringilla"
+            },
+            {
+              "german": "Kernbeißer",
+              "latin": "Coccothraustes coccothraustes"
+            },
+            {
+              "german": "Hakengimpel",
+              "latin": "Pinicola enucleator"
+            },
+            {
+              "german": "Gimpel",
+              "latin": "Pyrrhula pyrrhula"
+            },
+            {
+              "german": "Wüstengimpel",
+              "latin": "Bucanetes githagineus"
+            },
+            {
+              "german": "Karmingimpel",
+              "latin": "Carpodacus erythrinus"
+            },
+            {
+              "german": "Grünfink",
+              "latin": "Chloris chloris"
+            },
+            {
+              "german": "Berghänfling",
+              "latin": "Linaria flavirostris"
+            },
+            {
+              "german": "Bluthänfling",
+              "latin": "Linaria cannabina"
+            },
+            {
+              "german": "Taigabirkenzeisig",
+              "latin": "Acanthis flammea"
+            },
+            {
+              "german": "Alpenbirkenzeisig",
+              "latin": "Acanthis cabaret"
+            },
+            {
+              "german": "Polarbirkenzeisig",
+              "latin": "Acanthis hornemanni"
+            },
+            {
+              "german": "Kiefernkreuzschnabel",
+              "latin": "Loxia pytyopsittacus"
+            },
+            {
+              "german": "Fichtenkreuzschnabel",
+              "latin": "Loxia curvirostra"
+            },
+            {
+              "german": "Bindenkreuzschnabel",
+              "latin": "Loxia leucoptera"
+            },
+            {
+              "german": "Stieglitz",
+              "latin": "Carduelis carduelis"
+            },
+            {
+              "german": "Zitronenzeisig",
+              "latin": "Carduelis citrinella"
+            },
+            {
+              "german": "Girlitz",
+              "latin": "Serinus serinus"
+            },
+            {
+              "german": "Erlenzeisig",
+              "latin": "Spinus spinus"
+            }
+          ]
+        },
+        {
+          "german": "Tundraammern",
+          "latin": "Calcariidae",
+          "species": [
+            {
+              "german": "Spornammer",
+              "latin": "Calcarius lapponicus"
+            },
+            {
+              "german": "Schneeammer",
+              "latin": "Plectrophenax nivalis"
+            }
+          ]
+        },
+        {
+          "german": "Ammern",
+          "latin": "Emberizidae",
+          "species": [
+            {
+              "german": "Grauammer",
+              "latin": "Emberiza calandra"
+            },
+            {
+              "german": "Goldammer",
+              "latin": "Emberiza citrinella"
+            },
+            {
+              "german": "Fichtenammer",
+              "latin": "Emberiza leucocephalos"
+            },
+            {
+              "german": "Zippammer",
+              "latin": "Emberiza cia"
+            },
+            {
+              "german": "Steinortolan",
+              "latin": "Emberiza buchanani"
+            },
+            {
+              "german": "Türkenammer",
+              "latin": "Emberiza cineracea"
+            },
+            {
+              "german": "Ortolan",
+              "latin": "Emberiza hortulana"
+            },
+            {
+              "german": "Grauortolan",
+              "latin": "Emberiza caesia"
+            },
+            {
+              "german": "Zaunammer",
+              "latin": "Emberiza cirlus"
+            },
+            {
+              "german": "Zwergammer",
+              "latin": "Emberiza pusilla"
+            },
+            {
+              "german": "Waldammer",
+              "latin": "Emberiza rustica"
+            },
+            {
+              "german": "Weidenammer",
+              "latin": "Emberiza aureola"
+            },
+            {
+              "german": "Kappenammer",
+              "latin": "Emberiza melanocephala"
+            },
+            {
+              "german": "Braunkopfammer",
+              "latin": "Emberiza bruniceps"
+            },
+            {
+              "german": "Maskenammer",
+              "latin": "Emberiza spodocephala"
+            },
+            {
+              "german": "Rohrammer",
+              "latin": "Emberiza schoeniclus"
+            }
+          ]
+        },
+        {
+          "german": "Waldsänger",
+          "latin": "Parulidae",
+          "species": [
+            {
+              "german": "Meisenwaldsänger",
+              "latin": "Setophaga americana"
+            },
+            {
+              "german": "Grünmantel-Waldsänger",
+              "latin": "Setophaga virens"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
